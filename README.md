@@ -70,7 +70,7 @@ A **Linear Regression model** was used to understand how independent variables i
 ### Direct HTML Preview
 
 Use:
-👉 https://htmlpreview.github.io/?https://github.com/yourusername/heart-disease-ml-analysis/blob/main/index.html
+👉 [https://htmlpreview.github.io/?https://github.com/yourusername/heart-disease-ml-analysis/blob/main/index.html](https://github.com/devakiran046/Heart-Disease-prediction/blob/main/Heartdiseasepred.ipynb)
 
 ---
 
